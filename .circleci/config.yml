@@ -17,7 +17,7 @@ jobs:
           command: npm install jest-junit
       - run:
           name: Run tests
-          command: npm run test --ci --runInBand --reporters=default --reporters=jest-junit
+          command: ./node_modules/.bin/jest --watchAll=false --ci --runInBand --reporters=default --reporters=jest-junit
       - store_test_results:
           path: ./test-results/
   deploy:
